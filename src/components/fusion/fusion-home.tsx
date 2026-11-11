@@ -19,12 +19,12 @@ import "./fusion.css";
 import "./signature.css";
 
 const practices = [
-  { title: "Administración pública", label: "La responsabilidad no se presume por el cargo.", text: "Peculado, cohecho, concusión y enriquecimiento ilícito. Defensa de funcionarios, exfuncionarios y contratistas. Representación de instituciones, previa revisión de conflictos de interés.", href: "/areas-de-practica/delitos-administracion-publica", image: "/estudio/preparacion-expediente.webp", tags: "Peculado · Cohecho · Concusión" },
+  { title: "Administración pública", label: "La responsabilidad no se presume por el cargo, la función o el desempeño.", text: "Defensa de personas particulares, funcionarios públicos y personas vinculadas al sistema financiero, como bancos y cooperativas. Peculado, incluido el bancario, cohecho, concusión y enriquecimiento ilícito.", href: "/areas-de-practica/delitos-administracion-publica", image: "/estudio/preparacion-expediente.webp", tags: "Peculado · Cohecho · Concusión" },
   { title: "Penal económico", label: "Leer más allá de los números.", text: "Defensa ante investigaciones que involucran decisiones empresariales, documentación, operaciones comerciales y patrimonio.", href: "/derecho-penal-economico", image: "/estudio/laptop-quito.webp", tags: "Empresa · Patrimonio · Prueba" },
-  { title: "Delitos financieros", label: "Cada operación necesita contexto.", text: "Análisis de origen de fondos, trazabilidad patrimonial y prueba financiera en investigaciones por lavado de activos.", href: "/areas-de-practica/lavado-de-activos", image: "/estudio/firmando.webp", tags: "Origen de fondos · Pericias" },
+  { title: "Delitos financieros", label: "Cada operación requiere contexto.", text: "Origen de fondos, trazabilidad patrimonial y prueba financiera en investigaciones por lavado de activos, peculado, cohecho, concusión, enriquecimiento privado no justificado, estafas y otras defraudaciones.", href: "/areas-de-practica/lavado-de-activos", image: "/estudio/firmando.webp", tags: "Lavado · Estafa · Defraudaciones" },
   { title: "Garantías y litigio", label: "La estrategia también está en los límites.", text: "Debido proceso, garantías constitucionales, audiencias y recursos. Segunda opinión técnica sobre asuntos penales complejos.", href: "/areas-de-practica/litigio-penal-estrategico", image: "/estudio/mesa-litigio.webp", tags: "Libertad · Debido proceso · Recursos" },
 ];
-const featured = faqs.filter(f => ["¿Qué debo hacer si recibo una notificación de Fiscalía?", "¿El Dr. Fausto Vásquez Cevallos atiende personalmente?", "¿La información del cliente es confidencial?", "¿Atienden casos de funcionarios públicos?"].includes(f.question));
+const featured = faqs.filter(f => ["¿Qué debo hacer si recibo una notificación de Fiscalía?", "¿El Dr. Fausto Vásquez Cevallos atiende personalmente?", "¿La información del cliente es confidencial?", "¿Atienden casos de funcionarios públicos?", "¿Atienden también a personas particulares?"].includes(f.question));
 const ease = [0.22, 1, 0.36, 1] as const;
 
 function Hero() {
@@ -32,8 +32,8 @@ function Hero() {
     <PanoramicHero photo={heroPhotos.home} variant="home" titleId="sv-title">
       <p className="sv-kicker">Quito, Ecuador · Ejercicio desde 2000</p>
       <h1 id="sv-title">Fausto <span>Vásquez Cevallos<span className="fv-cover__point">.</span></span></h1>
-      <p className="fv-cover__line">El arte de <em>anticiparse.</em></p>
-      <p className="fv-cover__lead">Defensa penal en Quito. Delitos contra la administración pública y derecho penal económico.</p>
+      <p className="fv-cover__line">Defensa penal en <em>Quito, Ecuador.</em></p>
+      <p className="fv-cover__lead">Experto en defensa penal en delitos contra la administración pública, derecho penal económico y otros delitos.</p>
       <Link className="fv-cover__action" href="#consulta-form">
         Solicitar evaluación privada <ArrowUpRight size={19} aria-hidden="true" />
       </Link>
@@ -44,8 +44,8 @@ function Hero() {
 function AuthorityBand() {
   const facts = [
     { value: <><em>Desde</em> 2000</>, key: "ejercicio", label: "Ejercicio penal" },
-    { value: <>{books.length} <em>obras</em></>, key: "obras", label: "Jurídicas publicadas" },
-    { value: <>3 <em>universidades</em></>, key: "docencia", label: "Docencia y dirección de tesis" },
+    { value: <><em>Obra</em> jurídica</>, key: "obras", label: "Libros y artículos publicados" },
+    { value: <>5 <em>universidades</em></>, key: "formacion", label: "Ecuador, Colombia, España y Alemania" },
   ];
   const backdrop = heritage.garciaMoreno;
   return <section className="fv-authority" aria-label="Trayectoria verificable">
@@ -73,12 +73,12 @@ function PracticeExplorer() {
 }
 
 function CityBand() {
-  const photo = heritage.panorama;
+  const photo = heritage.moderno;
   return <section className="fv-city" aria-labelledby="ciudad-titulo">
-    <Image src={photo.src} alt="Centro Histórico de Quito visto desde El Panecillo, con la Basílica del Voto Nacional al fondo" fill sizes="100vw" />
+    <Image src={photo.src} alt="Edificios del Quito empresarial en la avenida 12 de Octubre al atardecer" fill sizes="100vw" style={{ objectPosition: "center 80%" }} />
     <div className="fv-city__copy">
       <p className="sv-kicker">Quito · Ecuador</p>
-      <h2 id="ciudad-titulo">En el corazón de Quito, <em>desde 2000.</em></h2>
+      <h2 id="ciudad-titulo">Quito moderno, <em>mitad del mundo.</em></h2>
     </div>
     <p className="fv-city__credit">{photo.place} · <a href={photo.source} target="_blank" rel="noreferrer">{photo.author}</a>, <a href={photo.licenseUrl} target="_blank" rel="noreferrer">{photo.license}</a></p>
   </section>;
@@ -87,16 +87,17 @@ function CityBand() {
 function JuristPortrait() {
   const [selected, setSelected] = useState("litigio");
   const views = [
-    {id:"litigio", name:"El litigante", title:"La práctica afina el criterio.", text:"Ejercicio profesional desde el año 2000. Lectura del expediente, análisis de la prueba y estrategia para asuntos penales de alta complejidad.", href:"/firma", link:"Conocer su trayectoria"},
-    {id:"docencia", name:"El profesor", title:"Enseñar también es profundizar.", text:"La docencia en derecho penal complementa el ejercicio profesional: examinar los fundamentos, discutir los argumentos y transmitir el conocimiento jurídico.", href:"/academia", link:"Explorar la actividad académica"},
-    {id:"obra", name:"El autor", title:"El pensamiento queda escrito.", text:"Obras dedicadas al derecho penal, la prueba documental y el proceso. Una biblioteca que prolonga la conversación entre teoría y práctica.", href:"/publicaciones", link:"Consultar publicaciones"},
+    {id:"litigio", name:"El litigante", title:"Fundamento dogmático.", text:"Ejercicio profesional desde el año 2000. Lectura del expediente, análisis de la prueba y estrategia para asuntos penales de alta complejidad.", href:"/firma", link:"Conocer su trayectoria"},
+    {id:"docencia", name:"El académico", title:"Socializar el conocimiento y fortalecer el pensamiento crítico.", text:"La docencia en derecho penal complementa el ejercicio profesional: examinar los fundamentos, discutir los argumentos y transmitir el conocimiento jurídico.", href:"/academia", link:"Explorar la actividad académica"},
+    {id:"expositor", name:"El expositor", title:"El derecho también se defiende en el foro.", text:"Conferencias, seminarios y jornadas sobre derecho penal, prueba y proceso, dirigidos a profesionales, estudiantes e instituciones.", href:"/eventos", link:"Ver conferencias"},
+    {id:"obra", name:"El autor", title:"El pensamiento queda escrito.", text:"Obras dedicadas al derecho penal, la prueba documental y el proceso, entre ellas «La sustanciación del proceso penal», en tres tomos.", href:"/publicaciones", link:"Consultar publicaciones"},
   ];
   const current = views.find(view=>view.id===selected)!;
-  return <section id="jurista" className="sv-jurist sv-jurist--curated"><figure className="sv-jurist__frame"><Image src="/estudio/fausto-trayectoria.webp" alt="Fausto Vásquez Cevallos sentado junto a los diplomas de su despacho" fill sizes="(max-width:760px) 100vw, 48vw"/><figcaption><span>Fausto Vásquez Cevallos</span><small>Jurista penalista · Quito</small></figcaption></figure><div className="sv-jurist__body"><p className="sv-kicker">El criterio tiene autor</p><h2>Litigante, profesor<br /><em>y autor.</em></h2><div className="sv-jurist__tabs" aria-label="Perspectivas del jurista">{views.map(view=><button type="button" key={view.id} aria-pressed={selected===view.id} onClick={()=>setSelected(view.id)}>{view.name}</button>)}</div><div className="sv-jurist__perspective" aria-live="polite"><h3>{current.title}</h3><p>{current.text}</p><Link className="sv-link" href={current.href}>{current.link}<ArrowUpRight size={18}/></Link></div><div className="sv-books"><p className="sv-kicker">Obra jurídica</p>{books.map(book=><Link href={`/publicaciones#${book.id}`} key={book.id}><span>{book.title}</span><ArrowUpRight size={18}/></Link>)}</div></div></section>;
+  return <section id="jurista" className="sv-jurist sv-jurist--curated"><figure className="sv-jurist__frame"><Image src="/estudio/fausto-trayectoria.webp" alt="Fausto Vásquez Cevallos sentado junto a los diplomas de su despacho" fill sizes="(max-width:760px) 100vw, 48vw"/><figcaption><span>Fausto Vásquez Cevallos</span><small>Jurista penalista · Quito</small></figcaption></figure><div className="sv-jurist__body"><p className="sv-kicker">El criterio tiene autor</p><h2>Litigante, académico, <em>expositor y autor.</em></h2><div className="sv-jurist__tabs" aria-label="Perspectivas del jurista">{views.map(view=><button type="button" key={view.id} aria-pressed={selected===view.id} onClick={()=>setSelected(view.id)}>{view.name}</button>)}</div><div className="sv-jurist__perspective" aria-live="polite"><h3>{current.title}</h3><p>{current.text}</p><Link className="sv-link" href={current.href}>{current.link}<ArrowUpRight size={18}/></Link></div><div className="sv-books"><p className="sv-kicker">Obra jurídica</p>{books.map(book=><Link href={`/publicaciones#${book.id}`} key={book.id}><span>{book.title}{book.id === "sustanciacion-proceso" && <small className="sv-books__note"> · tres tomos</small>}</span><ArrowUpRight size={18}/></Link>)}</div></div></section>;
 }
 
 export function FusionHome() {
-  return <div className="sv"><Hero/><AuthorityBand/><AcademicCredentials showAcademicLink/><PracticeExplorer/>
+  return <div className="sv"><Hero/><AuthorityBand/><AcademicCredentials showAcademicLink variant="formacion"/><PracticeExplorer/>
     <MethodChess/>
     <CityBand/>
     <JuristPortrait/>
@@ -114,6 +115,6 @@ export function FusionHome() {
       </div>
     </section>
     <section className="sv-faq" id="faq"><p className="sv-kicker">Antes de conversar</p><div>{featured.map(faq=><details key={faq.question}><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>)}</div></section>
-    <section className="sv-close" id="perspectiva"><div className="sv-close__copy"><p className="sv-kicker">Fausto Vásquez Cevallos · Estudio Jurídico</p><p>El arte de<br /><em>anticiparse.</em></p><Link className="sv-link" href="#consulta-form">Solicitar evaluación privada <ArrowUpRight size={20}/></Link></div><figure className="sv-close__portrait"><Image src="/estudio/ventana-quito.webp" alt="El Dr. Fausto Vásquez Cevallos junto al ventanal del despacho, con el rostro y la ciudad de Quito a la vista" fill sizes="(max-width:760px) 88vw, 40vw"/></figure></section>
+    <section className="sv-close" id="perspectiva"><div className="sv-close__copy"><p className="sv-kicker">Fausto Vásquez Cevallos · Estudio Jurídico</p><p>Prever el escenario, diseñar la estrategia y <em>ejecutar la acción.</em></p><Link className="sv-link" href="#consulta-form">Solicitar evaluación privada <ArrowUpRight size={20}/></Link></div><figure className="sv-close__portrait"><Image src="/estudio/ventana-quito.webp" alt="El Dr. Fausto Vásquez Cevallos junto al ventanal del despacho, con el rostro y la ciudad de Quito a la vista" fill sizes="(max-width:760px) 88vw, 40vw"/></figure></section>
   </div>;
 }

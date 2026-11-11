@@ -379,6 +379,11 @@ export const faqs = [
     answer: "Sí. La firma cuenta con experiencia en defensa de funcionarios, servidores públicos y exautoridades investigadas por delitos contra la administración pública o relacionados con el ejercicio del cargo.",
   },
   {
+    topic: "Especialidades",
+    question: "¿Atienden también a personas particulares?",
+    answer: "Sí. Además de funcionarios y exautoridades, el despacho defiende a personas particulares, empresarios y personas vinculadas al sistema financiero, como bancos y cooperativas.",
+  },
+  {
     topic: "Evaluación y cita",
     question: "¿Qué diferencia hay entre evaluación jurídica y representación?",
     answer: "La evaluación es un diagnóstico estratégico del caso, sus riesgos y escenarios. La representación implica la dirección técnica y jurídica del proceso desde la etapa en que se encuentre.",

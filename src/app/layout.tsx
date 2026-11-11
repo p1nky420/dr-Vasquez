@@ -131,6 +131,10 @@ const institutionalJsonLd = {
       ],
       alumniOf: [
         { "@type": "CollegeOrUniversity", name: "Universidad Central del Ecuador" },
+        { "@type": "CollegeOrUniversity", name: "Universidad Externado de Colombia" },
+        { "@type": "CollegeOrUniversity", name: "Universitat Pompeu Fabra" },
+        { "@type": "CollegeOrUniversity", name: "Universitat de Barcelona" },
+        { "@type": "CollegeOrUniversity", name: "Georg-August-Universität Göttingen" },
       ],
       knowsAbout: [
         "Derecho penal económico",

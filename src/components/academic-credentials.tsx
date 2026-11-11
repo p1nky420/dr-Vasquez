@@ -3,7 +3,7 @@
 import { useId, useState, type KeyboardEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BookOpenText } from "lucide-react";
+import { ArrowUpRight, BookOpenText, Landmark } from "lucide-react";
 import { books, researchArticle } from "@/lib/publications";
 import "./academic-credentials.css";
 
@@ -42,7 +42,47 @@ const credentials = [
   },
 ];
 
-export function AcademicCredentials({ showAcademicLink = false }: { showAcademicLink?: boolean }) {
+type Credential = {
+  name: string;
+  logo?: { src: string; width: number; height: number };
+  role: string;
+  description: string;
+  references: { label: string; url: string }[];
+};
+
+// Universidades donde se formó el Dr., según los datos que aportó para la home.
+const formation: Credential[] = [
+  {
+    name: "Universidad Central del Ecuador",
+    logo: { src: "/university-uce.png", width: 300, height: 300 },
+    role: "Doctorado y maestrías",
+    description: "Doctor en Jurisprudencia y Abogado de los Tribunales y Juzgados de la República, con maestrías en Derecho Penal. Su obra académica incluye un artículo sobre tipicidad y culpabilidad en la Revista Ciencias Sociales de la universidad.",
+    references: credentials[0].references,
+  },
+  {
+    name: "Universidad Externado de Colombia",
+    logo: { src: "/university-externado.svg", width: 302, height: 85 },
+    role: "Bogotá · Colombia",
+    description: "Máster en Derecho Penal y Máster en Derecho Procesal Penal.",
+    references: [],
+  },
+  {
+    name: "Universitat Pompeu Fabra · Universitat de Barcelona",
+    logo: { src: "/university-upf-transparent.png", width: 512, height: 177 },
+    role: "Barcelona · España",
+    description: "Máster en Derecho Penal, con las universidades Pompeu Fabra y de Barcelona.",
+    references: [],
+  },
+  {
+    name: "Georg-August-Universität Göttingen",
+    role: "Gotinga · Alemania",
+    description: "Formación académica en la Georg-August-Universität Göttingen.",
+    references: [],
+  },
+];
+
+export function AcademicCredentials({ showAcademicLink = false, variant = "docencia" }: { showAcademicLink?: boolean; variant?: "docencia" | "formacion" }) {
+  const items: Credential[] = variant === "formacion" ? formation : credentials;
   const id = useId();
   const [selected, setSelected] = useState(0);
   const tabId = (index: number) => `${id}-tab-${index}`;
@@ -51,10 +91,10 @@ export function AcademicCredentials({ showAcademicLink = false }: { showAcademic
   function onTabKeyDown(event: KeyboardEvent<HTMLButtonElement>, index: number) {
     let next: number;
     switch (event.key) {
-      case "ArrowRight": next = (index + 1) % credentials.length; break;
-      case "ArrowLeft": next = (index + credentials.length - 1) % credentials.length; break;
+      case "ArrowRight": next = (index + 1) % items.length; break;
+      case "ArrowLeft": next = (index + items.length - 1) % items.length; break;
       case "Home": next = 0; break;
-      case "End": next = credentials.length - 1; break;
+      case "End": next = items.length - 1; break;
       default: return;
     }
     event.preventDefault();
@@ -68,7 +108,7 @@ export function AcademicCredentials({ showAcademicLink = false }: { showAcademic
         <header className="fv-credentials__intro">
           <div>
             <p className="fv-credentials__eyebrow">Trayectoria académica</p>
-            <h2 id={`${id}-title`}>Formación, docencia y obra.</h2>
+            <h2 id={`${id}-title`}>{variant === "formacion" ? "Formación académica." : "Formación, docencia y obra."}</h2>
           </div>
           {showAcademicLink && (
             <Link className="fv-credentials__link" href="/academia#trayectoria-academica">
@@ -77,7 +117,7 @@ export function AcademicCredentials({ showAcademicLink = false }: { showAcademic
           )}
         </header>
         <div className="fv-credentials__rail" role="tablist" aria-label="Instituciones de la trayectoria académica">
-          {credentials.map((credential, index) => (
+          {items.map((credential, index) => (
             <button key={credential.name} type="button" role="tab" id={tabId(index)}
               aria-controls={panelId(index)} aria-selected={selected === index}
               tabIndex={selected === index ? 0 : -1}
@@ -86,7 +126,7 @@ export function AcademicCredentials({ showAcademicLink = false }: { showAcademic
                 {credential.logo ? (
                   <Image {...credential.logo} alt="" sizes="(max-width: 540px) 92px, 130px" />
                 ) : (
-                  <BookOpenText size={43} strokeWidth={1.15} />
+                  variant === "formacion" ? <Landmark size={40} strokeWidth={1.15} /> : <BookOpenText size={43} strokeWidth={1.15} />
                 )}
               </span>
               <span className="fv-credentials__name">{credential.name}</span>
@@ -94,7 +134,7 @@ export function AcademicCredentials({ showAcademicLink = false }: { showAcademic
             </button>
           ))}
         </div>
-        {credentials.map((credential, index) => (
+        {items.map((credential, index) => (
           <div className="fv-credentials__details" key={credential.name} role="tabpanel"
             id={panelId(index)} aria-labelledby={tabId(index)} hidden={selected !== index}>
             <p>{credential.description}</p>

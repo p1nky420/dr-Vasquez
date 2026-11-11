@@ -69,7 +69,7 @@ const pageJsonLd = {
     {
       "@type": "FAQPage",
       "@id": "https://www.faustovasquezabogado.com/#faq",
-      mainEntity: faqs.filter(f => ["¿Qué debo hacer si recibo una notificación de Fiscalía?", "¿El Dr. Fausto Vásquez Cevallos atiende personalmente?", "¿La información del cliente es confidencial?", "¿Atienden casos de funcionarios públicos?"].includes(f.question)).map((faq) => ({
+      mainEntity: faqs.filter(f => ["¿Qué debo hacer si recibo una notificación de Fiscalía?", "¿El Dr. Fausto Vásquez Cevallos atiende personalmente?", "¿La información del cliente es confidencial?", "¿Atienden casos de funcionarios públicos?", "¿Atienden también a personas particulares?"].includes(f.question)).map((faq) => ({
         "@type": "Question",
         name: faq.question,
         acceptedAnswer: { "@type": "Answer", text: faq.answer },

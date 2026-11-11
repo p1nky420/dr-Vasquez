@@ -1,5 +1,5 @@
 /**
- * Fotografías del Centro Histórico de Quito usadas en la portada.
+ * Fotografías de Quito usadas en la home.
  * Todas proceden de Wikimedia Commons. Se publican en blanco y negro
  * (obra derivada); las licencias CC BY-SA exigen citar autor y licencia,
  * y que la versión adaptada se comparta con la misma licencia.
@@ -75,6 +75,16 @@ export const heritage = {
     license: "CC BY-SA 3.0",
     licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     source: "https://commons.wikimedia.org/wiki/File:Quito_calle_Venezuela_Basilica.jpg",
+  },
+  moderno: {
+    src: "/patrimonio/quito-moderno.webp",
+    width: 960,
+    height: 720,
+    place: "Avenida 12 de Octubre, Quito",
+    author: "Bernardo Arias",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    source: "https://commons.wikimedia.org/wiki/File:12_de_Octubre_Avenue_Skyline,_modern_downtown_Quito.png",
   },
   archivo: {
     src: "/patrimonio/quito-1900.webp",
