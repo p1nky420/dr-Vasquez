@@ -16,8 +16,8 @@ const steps = [
   {
     id: "estrategia",
     label: "Estrategia",
-    title: "Decidir qué debe demostrar la defensa.",
-    text: "Ejercicio de la defensa: pruebas de descargo y de cargo, y salvaguarda del derecho a la presunción de inocencia.",
+    title: "Ejercicio de la defensa.",
+    text: "Pruebas de descargo y de cargo, y salvaguarda del derecho a la presunción de inocencia.",
   },
   {
     id: "audiencia",

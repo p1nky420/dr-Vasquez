@@ -88,7 +88,7 @@ function JuristPortrait() {
   const [selected, setSelected] = useState("litigio");
   const views = [
     {id:"litigio", name:"El litigante", title:"Fundamento dogmático.", text:"Ejercicio profesional desde el año 2000. Lectura del expediente, análisis de la prueba y estrategia para asuntos penales de alta complejidad.", href:"/firma", link:"Conocer su trayectoria"},
-    {id:"docencia", name:"El académico", title:"Socializar el conocimiento y fortalecer el pensamiento crítico.", text:"La docencia en derecho penal complementa el ejercicio profesional: examinar los fundamentos, discutir los argumentos y transmitir el conocimiento jurídico.", href:"/academia", link:"Explorar la actividad académica"},
+    {id:"docencia", name:"El académico", title:"Socializar el conocimiento y fortalecer el pensamiento crítico.", text:"La docencia en derecho penal complementa el ejercicio profesional al examinar los fundamentos, discutir los argumentos y transmitir el conocimiento jurídico.", href:"/academia", link:"Explorar la actividad académica"},
     {id:"expositor", name:"El expositor", title:"El derecho también se defiende en el foro.", text:"Conferencias, seminarios y jornadas sobre derecho penal, prueba y proceso, dirigidos a profesionales, estudiantes e instituciones.", href:"/eventos", link:"Ver conferencias"},
     {id:"obra", name:"El autor", title:"El pensamiento queda escrito.", text:"Obras dedicadas al derecho penal, la prueba documental y el proceso, entre ellas «La sustanciación del proceso penal», en tres tomos.", href:"/publicaciones", link:"Consultar publicaciones"},
   ];
