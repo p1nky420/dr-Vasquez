@@ -51,3 +51,14 @@ docs/marca/
 # Notas privadas de producto y estado de la herramienta de diseño (repo público)
 PRODUCT.md
 .impeccable/
+
+# respaldo: reglas de seguridad
+.env.*
+node_modules/
+.next/
+dist/
+.turbo/
+.venv/
+*.pem
+*.key
+!.env.example
