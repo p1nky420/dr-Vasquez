@@ -24,7 +24,7 @@ export function ConsultationActions({ source, message }: { source: string; messa
         <details className="consult-actions__form" onToggle={event => {
           if (event.currentTarget.open) setFormOpened(true);
         }}>
-          <summary>Prefiero enviar mis datos por la web</summary>
+          <summary>Enviar mis datos mediante el formulario</summary>
           {formOpened && <QuickIntake source={source} deliveryConfirmed />}
         </details>
       )}

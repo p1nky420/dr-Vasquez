@@ -8,9 +8,9 @@ export function AcademyInterest({ program }: { program?: string }) {
     slug, code, label: `Nivel ${level} · ${title}`,
   }));
   const whatsapp = Object.fromEntries(options.map(({ slug, label }) => [
-    slug, whatsappHref(`Hola, me interesa la formación de la Academia. ¿Pueden avisarme cuando se abra la convocatoria de ${label}?`),
+    slug, whatsappHref(`Estimados: me interesa la formación de la Academia. Solicito ser informado cuando se abra la convocatoria de ${label}.`),
   ]));
-  whatsapp.general = whatsappHref("Hola, me interesa la formación de la Academia. ¿Pueden avisarme cuando abran las próximas convocatorias?");
+  whatsapp.general = whatsappHref("Estimados: me interesa la formación de la Academia. Solicito ser informado sobre las próximas convocatorias.");
   const siteKey = academyInterestSiteKey();
 
   return (

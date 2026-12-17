@@ -97,7 +97,7 @@ export default function PublicacionesPage() {
       <aside className="in-wrap in-action" aria-labelledby="biblioteca-disponibilidad">
         <div><h2 id="biblioteca-disponibilidad">Disponibilidad de los libros</h2><p>El despacho puede confirmar qué obras están disponibles para consulta.</p></div>
         <div className="in-action__links">
-          <WhatsappCta location="interior-cierre" label="Consultar publicaciones" message="Hola, deseo consultar sobre las publicaciones del Dr. Fausto Vásquez Cevallos." />
+          <WhatsappCta location="interior-cierre" label="Consultar publicaciones" message="Estimado Dr. Fausto Vásquez Cevallos: deseo consultar la disponibilidad de sus publicaciones." />
           <Link href="/academia#contenido" className="ed-text-link">Explorar formación en derecho penal <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </div>
       </aside>

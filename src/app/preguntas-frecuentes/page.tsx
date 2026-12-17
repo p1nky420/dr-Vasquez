@@ -31,19 +31,19 @@ export default function FaqPage() {
       />
       <PageHero
         eyebrow="Orientación inicial"
-        title="Claridad antes de dar el siguiente paso."
-        text="Respuestas sobre el proceso penal y la atención del despacho. Son orientaciones generales y no sustituyen la evaluación privada de un caso."
+        title="Nociones esenciales antes de decidir."
+        text="Respuestas sobre el proceso penal y la atención del despacho. Constituyen orientaciones de carácter general y no sustituyen el análisis individual de cada caso."
         photo={heroPhotos.meetings}
         actionLabel="Buscar una respuesta"
       />
       <section id="contenido" className="in-wrap in-faq" aria-labelledby="preguntas-titulo">
         <header className="in-heading">
           <p className="ed-kicker">Preguntas frecuentes</p>
-          <h2 id="preguntas-titulo">Encuentre su pregunta</h2>
+          <h2 id="preguntas-titulo">Consulte por materia</h2>
         </header>
         <FaqExplorer items={faqs} />
         <aside className="in-faq__help">
-          <div><h3>¿Su situación requiere una revisión individual?</h3><p>El despacho puede orientarle en una evaluación privada.</p></div>
+          <div><h3>¿Su situación requiere una revisión individual?</h3><p>El despacho puede examinarla en una evaluación privada.</p></div>
           <Link className="fv-cover__action" href="/contacto#contenido">Coordinar una consulta <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </aside>
       </section>

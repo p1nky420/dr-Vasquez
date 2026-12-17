@@ -43,9 +43,9 @@ export default function AcademiaPage() {
         <header className="in-heading academy-heading">
           <div>
             <p className="ed-kicker">Ruta de formación</p>
-            <h2 id="programas">Encuentre su punto de partida.</h2>
+            <h2 id="programas">Elija el nivel acorde con su formación.</h2>
           </div>
-          <Link className="ed-text-link" href="#lista-de-interes">Avisarme cuando abran inscripciones <ArrowDown size={17} aria-hidden="true" /></Link>
+          <Link className="ed-text-link" href="#lista-de-interes">Recibir aviso de apertura de inscripciones <ArrowDown size={17} aria-hidden="true" /></Link>
         </header>
         <div className="academy-catalog">
           {academyPrograms.map((program) => (
@@ -93,7 +93,7 @@ export default function AcademiaPage() {
           <p>Para una conferencia o actividad docente, indique la institución, el tema y las fechas tentativas.</p>
         </div>
         <div className="in-action__links">
-          <a className="ed-text-link" href={whatsappHref("Hola, deseo consultar sobre una actividad académica con Fausto Vásquez Cevallos.")} target="_blank" rel="noreferrer">Consultar actividad académica <ArrowUpRight size={17} aria-hidden="true" /></a>
+          <a className="ed-text-link" href={whatsappHref("Estimado Dr. Fausto Vásquez Cevallos: deseo consultar su disponibilidad para una actividad académica.")} target="_blank" rel="noreferrer">Consultar actividad académica <ArrowUpRight size={17} aria-hidden="true" /></a>
           <Link href="/eventos#contenido" className="ed-text-link">Ver formatos de encuentro <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </div>
       </aside>

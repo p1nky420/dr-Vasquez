@@ -79,7 +79,7 @@ export function AcademyInterestForm({ options, selected, whatsapp, siteKey }: {
     <label>
       Programa de interés
       <select name="program" value={program} onChange={(event) => setProgram(event.target.value)}>
-        <option value="general">Quiero conocer las próximas convocatorias</option>
+        <option value="general">Información sobre próximas convocatorias</option>
         {options.map((option) => <option key={option.slug} value={option.slug}>{option.label}</option>)}
       </select>
     </label>

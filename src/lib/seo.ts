@@ -34,7 +34,7 @@ export const practiceLandings: PracticeLanding[] = [
     metaDescription:
       "Defensa técnica en investigaciones por lavado de activos y delitos financieros en Ecuador: origen de fondos, trazabilidad patrimonial, pericias contables y estándares probatorios.",
     eyebrow: "Derecho penal económico",
-    lede: "Las investigaciones por lavado de activos se construyen sobre prueba documental, pericias contables y trazabilidad patrimonial. La defensa se decide en cómo se leen esos elementos, no en la audiencia.",
+    lede: "Las investigaciones por lavado de activos se construyen sobre prueba documental, pericias contables y trazabilidad patrimonial. La suerte de la defensa se define en la valoración técnica de esos elementos, mucho antes de la audiencia.",
     image: "/practice-area-lavado-activos.png",
     firstReview: "Ubicamos las operaciones bajo investigación, los períodos que abarca el expediente y las pericias o requerimientos ya emitidos.",
     situations: [
@@ -65,7 +65,7 @@ export const practiceLandings: PracticeLanding[] = [
       {
         question: "¿Qué debo hacer si la Fiscalía pide información sobre mis cuentas?",
         answer:
-          "Solicite asesoría antes de entregar documentación o rendir versión. La forma en que se presenta la información financiera en la etapa inicial condiciona toda la investigación posterior, y una entrega desordenada puede generar inferencias que después cuesta mucho revertir.",
+          "Solicite asesoría antes de entregar documentación o rendir versión. La forma en que se presenta la información financiera en la etapa inicial condiciona toda la investigación posterior, y una entrega desordenada puede generar inferencias difíciles de desvirtuar en etapas posteriores.",
       },
       {
         question: "¿Pueden incautar mis bienes antes de una sentencia?",
@@ -129,7 +129,7 @@ export const practiceLandings: PracticeLanding[] = [
       {
         question: "¿Puedo ser procesado por una decisión que firmé siguiendo informes técnicos?",
         answer:
-          "Es un escenario frecuente. La defensa se construye sobre el principio de confianza y los límites de la imputación objetiva: hasta dónde alcanzaba el deber de verificación del firmante respecto del trabajo técnico de otros.",
+          "Es un supuesto frecuente. La defensa se construye sobre el principio de confianza y los límites de la imputación objetiva: hasta dónde alcanzaba el deber de verificación del firmante respecto del trabajo técnico de otros.",
       },
       {
         question: "¿Atienden casos de exautoridades ya fuera del cargo?",
@@ -211,7 +211,7 @@ export const practiceLandings: PracticeLanding[] = [
     metaDescription:
       "Revisión de expedientes, preparación de audiencias, apelación, casación y revisión. Segunda opinión técnica independiente sobre procesos penales en Ecuador.",
     eyebrow: "Alta complejidad",
-    lede: "La mayoría de los procesos no se pierden en el juicio: se pierden antes, en decisiones tomadas sin una teoría del caso construida. Una segunda opinión técnica llega a tiempo más veces de lo que se cree.",
+    lede: "La mayoría de los procesos no se pierden en el juicio: se pierden antes, en decisiones tomadas sin una teoría del caso construida. Una segunda opinión técnica oportuna puede reorientar la estrategia defensiva.",
     image: "/practice-area-litigio.png",
     firstReview: "Ordenamos el estado del proceso, la prueba disponible, las audiencias próximas y las decisiones que aún requieren revisión.",
     situations: [
@@ -247,7 +247,7 @@ export const practiceLandings: PracticeLanding[] = [
       {
         question: "¿Qué documentos debo llevar a una evaluación?",
         answer:
-          "Denuncia, versiones rendidas, providencias, partes policiales, informes periciales, impulsos fiscales y los escritos presentados. Con eso se puede hacer una lectura técnica seria del estado del proceso.",
+          "Denuncia, versiones rendidas, providencias, partes policiales, informes periciales, impulsos fiscales y los escritos presentados. Con esos elementos es posible un análisis técnico riguroso del estado del proceso.",
       },
       {
         question: "¿Se puede cambiar de abogado con el proceso avanzado?",

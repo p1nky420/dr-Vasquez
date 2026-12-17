@@ -30,8 +30,8 @@ export default function AreasPage() {
       <aside className="in-wrap in-action in-tint" aria-labelledby="practicas-orientacion">
         <div>
           <p className="ed-kicker">Orientación inicial</p>
-          <h2 id="practicas-orientacion">¿Por dónde empezar?</h2>
-          <p>Atendemos consultas de personas, funcionarios, contratistas y empresas. La primera conversación permite revisar el alcance del asunto y posibles conflictos de interés.</p>
+          <h2 id="practicas-orientacion">¿Cómo iniciar la consulta?</h2>
+          <p>El despacho atiende a personas naturales, servidores públicos, contratistas del Estado y personas jurídicas. La primera reunión permite delimitar el alcance del asunto y descartar conflictos de interés.</p>
         </div>
         <div className="in-action__links">
           <Link className="fv-cover__action" href="/contacto#contenido">Coordinar una consulta <ArrowUpRight size={17} aria-hidden="true" /></Link>

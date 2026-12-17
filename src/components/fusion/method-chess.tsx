@@ -5,13 +5,13 @@ const steps = [
     id: "expediente",
     label: "Expediente",
     title: "Reconstruir lo que ocurrió.",
-    text: "Ordenar fechas, informes y decisiones. Una cronología permite separar lo que consta en el expediente de lo que todavía debe comprobarse.",
+    text: "Ordenar fechas, informes y decisiones. La cronología permite distinguir lo que consta en el expediente de lo que aún debe acreditarse.",
   },
   {
     id: "contraste",
     label: "Contraste",
     title: "Poner a prueba la imputación.",
-    text: "Contrastar la hipótesis de Fiscalía con documentos, testimonios y pericias para identificar qué hechos están en disputa.",
+    text: "Contrastar la hipótesis fiscal con la prueba documental, testimonial y pericial para fijar los hechos controvertidos.",
   },
   {
     id: "estrategia",
@@ -23,7 +23,7 @@ const steps = [
     id: "audiencia",
     label: "Audiencia",
     title: "Preparar el momento de intervenir.",
-    text: "Ordenar los argumentos, preparar las preguntas y revisar qué opciones procesales quedan abiertas en cada etapa.",
+    text: "Ordenar los argumentos, preparar el interrogatorio y el contrainterrogatorio, y determinar qué opciones procesales permanecen abiertas en cada etapa.",
   },
 ];
 

@@ -16,7 +16,7 @@ export default function ContactoPage() {
     <div className="ed-page">
       <PageHero
         eyebrow="Contacto"
-        title="El primer paso es conversar."
+        title="Toda defensa comienza por el estudio del asunto."
         text="Coordine una evaluación privada con el despacho del Dr. Fausto Vásquez Cevallos."
         photo={heroPhotos.reception}
         actionLabel="Ver opciones de contacto"
@@ -26,7 +26,7 @@ export default function ContactoPage() {
           <p className="ed-kicker">Canales de atención</p>
           <h2 id="contacto-canales">Coordine su consulta</h2>
           <p>Comparta solo sus datos de contacto en el primer mensaje.</p>
-          <ConsultationActions source="contacto" message="Hola, deseo coordinar una evaluación privada con el Dr. Fausto Vásquez Cevallos." />
+          <ConsultationActions source="contacto" message="Estimado Dr. Fausto Vásquez Cevallos: deseo coordinar una evaluación privada." />
           <dl className="in-contact__facts">
             <div><dt><MapPin size={17} aria-hidden="true" />Ubicación</dt><dd>Quito, con cita previa</dd></div>
             <div><dt><Clock3 size={17} aria-hidden="true" />Horario</dt><dd>9:30 a 19:00</dd></div>

@@ -11,9 +11,9 @@ export const metadata: Metadata = {
 };
 
 const formats = [
-  { name: "Conferencias", icon: Mic2, description: "Exposición y conversación sobre un tema de derecho penal, prueba o proceso." },
-  { name: "Seminarios", icon: MessagesSquare, description: "Discusión jurídica con profundidad técnica y participación de los asistentes." },
-  { name: "Sesiones de formación", icon: GraduationCap, description: "Encuentros para profesionales e instituciones con alcance y formato acordados previamente." },
+  { name: "Conferencias", icon: Mic2, description: "Exposición magistral y discusión académica sobre problemas de derecho penal, prueba o proceso." },
+  { name: "Seminarios", icon: MessagesSquare, description: "Análisis técnico de una institución jurídica con participación activa de los asistentes." },
+  { name: "Sesiones de formación", icon: GraduationCap, description: "Programas para profesionales e instituciones, con contenidos, alcance y modalidad convenidos previamente." },
 ];
 
 export default function EventosPage() {
@@ -21,8 +21,8 @@ export default function EventosPage() {
     <div className="ed-page">
       <PageHero
         eyebrow="Encuentros"
-        title="El derecho se enriquece en conversación."
-        text="Conferencias, seminarios y espacios de discusión técnica. Una oportunidad para conectar el estudio del derecho con los desafíos de la práctica."
+        title="El derecho se construye en el debate académico."
+        text="Conferencias, seminarios y espacios de discusión técnica. Espacios para vincular la reflexión dogmática con los problemas de la práctica forense."
         photo={heroPhotos.meetings}
         actionLabel="Ver formatos de encuentro"
       />
@@ -30,7 +30,7 @@ export default function EventosPage() {
         <div>
           <header className="in-heading">
             <p className="ed-kicker">Formatos académicos</p>
-            <h2 id="encuentros-formatos">Cómo podemos colaborar</h2>
+            <h2 id="encuentros-formatos">Modalidades de participación</h2>
           </header>
           <ul className="in-events__formats">
             {formats.map(({ name, icon: Icon, description }) => (
@@ -41,13 +41,13 @@ export default function EventosPage() {
         <aside className="in-events__invitation" aria-labelledby="encuentros-propuesta">
           <p className="ed-kicker">Para instituciones</p>
           <h2 id="encuentros-propuesta">Proponga un encuentro</h2>
-          <p>Incluya en su mensaje los datos que nos permitan revisar la invitación.</p>
+          <p>Indique en su comunicación los datos necesarios para examinar la invitación.</p>
           <ul className="in-checklist">
             <li>Institución organizadora</li>
             <li>Tema y público al que se dirige</li>
             <li>Fechas tentativas y formato</li>
           </ul>
-          <WhatsappCta location="interior-cierre" label="Proponer un encuentro" message="Hola, deseo consultar disponibilidad del Dr. Fausto Vásquez Cevallos para una conferencia o encuentro jurídico." />
+          <WhatsappCta location="interior-cierre" label="Proponer un encuentro" message="Estimado Dr. Fausto Vásquez Cevallos: deseo consultar su disponibilidad del Dr. Fausto Vásquez Cevallos para una conferencia o encuentro jurídico." />
         </aside>
       </section>
     </div>

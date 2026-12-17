@@ -59,7 +59,7 @@ export function QuickIntake({ source = "home-quick", deliveryConfirmed = false }
     const form = new FormData(event.currentTarget);
     setDraft({ name: String(form.get("name") ?? ""), phone: String(form.get("phone") ?? ""), message: String(form.get("message") ?? ""), consent: form.get("consent") === "on" });
 
-    const whatsappDraft = whatsappHref(`Hola, soy ${String(form.get("name") ?? "").trim()}. Deseo coordinar una evaluación privada. Mi teléfono de contacto es ${String(form.get("phone") ?? "").trim()}.`);
+    const whatsappDraft = whatsappHref(`Estimado Dr. Fausto Vásquez Cevallos: mi nombre es ${String(form.get("name") ?? "").trim()}. Deseo coordinar una evaluación privada. Mi teléfono de contacto es ${String(form.get("phone") ?? "").trim()}.`);
     if (deliveryAvailable === false) {
       setFallbackUrl(whatsappDraft);
       setState("whatsapp");
@@ -102,7 +102,7 @@ export function QuickIntake({ source = "home-quick", deliveryConfirmed = false }
   }
 
   if (state === "whatsapp") {
-    return <div className="quick-intake" role="status"><MessageCircle size={28} className="text-[#c9a96a]" /><p className="mt-4 font-serif text-2xl text-[#f3eee4]">Continúe en una conversación privada.</p><p className="mt-4 text-sm leading-7 text-[#c2baae]">Su solicitud aún no se ha enviado. Abriremos WhatsApp con sus datos de contacto; podrá revisar el mensaje antes de enviarlo.</p><a href={fallbackUrl ?? whatsappHref("Hola, deseo coordinar una evaluación privada.")} target="_blank" rel="noreferrer" className="quick-intake__whatsapp" onClick={() => trackEvent("whatsapp_click", { source })}>Abrir WhatsApp <ArrowRight size={16} /></a><button type="button" className="mt-5 block text-sm text-[#c9a96a] underline underline-offset-4" onClick={() => setState("idle")}>Volver al formulario</button></div>;
+    return <div className="quick-intake" role="status"><MessageCircle size={28} className="text-[#c9a96a]" /><p className="mt-4 font-serif text-2xl text-[#f3eee4]">Continúe en una conversación privada.</p><p className="mt-4 text-sm leading-7 text-[#c2baae]">Su solicitud aún no se ha enviado. Abriremos WhatsApp con sus datos de contacto; podrá revisar el mensaje antes de enviarlo.</p><a href={fallbackUrl ?? whatsappHref("Estimado Dr. Fausto Vásquez Cevallos: deseo coordinar una evaluación privada.")} target="_blank" rel="noreferrer" className="quick-intake__whatsapp" onClick={() => trackEvent("whatsapp_click", { source })}>Abrir WhatsApp <ArrowRight size={16} /></a><button type="button" className="mt-5 block text-sm text-[#c9a96a] underline underline-offset-4" onClick={() => setState("idle")}>Volver al formulario</button></div>;
   }
 
   if (state === "done") {
@@ -119,7 +119,7 @@ export function QuickIntake({ source = "home-quick", deliveryConfirmed = false }
           <a
             className="quick-intake__whatsapp"
             href={whatsappHref(
-              "Hola, acabo de enviar una solicitud de evaluación desde la web y mi caso es urgente.",
+              "Estimado Dr. Fausto Vásquez Cevallos: he remitido una solicitud de evaluación desde el sitio web y deseo coordinar la atención.",
             )}
             target="_blank"
             rel="noreferrer"
@@ -167,7 +167,7 @@ export function QuickIntake({ source = "home-quick", deliveryConfirmed = false }
         <label className="quick-intake__label quick-intake__label--wide">
           Motivo de contacto <span className="quick-intake__optional">Opcional</span>
           <select className="quick-intake__input" name="message" defaultValue={draft.message}>
-            <option value="">Conversarlo en privado</option>
+            <option value="">Prefiero indicarlo en privado</option>
             <option>Administración pública</option><option>Derecho penal económico</option>
             <option>Garantías y recursos</option><option>Segunda opinión</option><option>Otro asunto penal</option>
           </select>
@@ -177,8 +177,8 @@ export function QuickIntake({ source = "home-quick", deliveryConfirmed = false }
       <label className="quick-intake__consent">
         <input type="checkbox" name="consent" defaultChecked={draft.consent} required />
         <span>
-          Autorizo el tratamiento de estos datos para evaluar mi consulta. Sin
-          compromiso: el envío no crea una relación abogado-cliente.
+          Autorizo el tratamiento de estos datos para la evaluación de mi consulta.
+          El envío no genera relación profesional abogado-cliente ni obligación alguna.
         </span>
       </label>
 

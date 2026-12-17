@@ -19,8 +19,8 @@ export default function GraciasPage() {
       />
       <section id="contenido" className="in-wrap in-confirmation" aria-labelledby="atencion-canales">
         <MessageCircle size={32} strokeWidth={1.3} aria-hidden="true" />
-        <h2 id="atencion-canales">Continuar la conversación</h2>
-        <WhatsappCta location="gracias" label="Consultar sobre mi solicitud" message="Hola, deseo consultar sobre mi solicitud de evaluación privada." />
+        <h2 id="atencion-canales">Seguimiento de su solicitud</h2>
+        <WhatsappCta location="gracias" label="Consultar sobre mi solicitud" message="Estimado Dr. Fausto Vásquez Cevallos: deseo consultar el estado de mi solicitud de evaluación privada." />
         <Link className="ed-text-link" href="/">Volver al inicio <ArrowUpRight size={16} aria-hidden="true" /></Link>
       </section>
     </div>

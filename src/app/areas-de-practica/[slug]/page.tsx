@@ -85,8 +85,8 @@ export default async function PracticeLandingPage({ params }: Params) {
         <div className="in-case__reading">
           <section aria-labelledby="caso-contexto">
             <header className="in-heading">
-              <p className="ed-kicker">Reconozca su situación</p>
-              <h2 id="caso-contexto">Cuándo consultar</h2>
+              <p className="ed-kicker">Supuestos frecuentes</p>
+              <h2 id="caso-contexto">Cuándo es oportuno consultar</h2>
             </header>
             <ul className="in-checklist">
               {landing.situations.map(text => <li key={text}>{text}</li>)}
@@ -114,7 +114,7 @@ export default async function PracticeLandingPage({ params }: Params) {
           <h2 id="caso-consulta">Qué revisa el despacho</h2>
           <p>{landing.firstReview}</p>
           <p className="in-case__privacy">Antes de recibir documentación, el despacho confirma disponibilidad y posibles conflictos de interés. Comparta solo sus datos de contacto en el primer mensaje.</p>
-          <ConsultationActions source={`especialidad-${landing.slug}`} message="Hola, deseo coordinar una evaluación privada con el Dr. Fausto Vásquez Cevallos." />
+          <ConsultationActions source={`especialidad-${landing.slug}`} message="Estimado Dr. Fausto Vásquez Cevallos: deseo coordinar una evaluación privada." />
         </aside>
       </div>
       {related.length > 0 && (

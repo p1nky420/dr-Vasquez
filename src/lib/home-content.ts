@@ -100,7 +100,7 @@ export const serviceCategories: ServiceCategory[] = [
     services: [
       "Biblioteca Jurídica Fausto Vásquez Cevallos",
       "Venta y envío nacional de libros jurídicos",
-      "Asesoría online por hora",
+      "Asesoría virtual por horas",
       "Asistente Jurídico FV",
     ],
   },
@@ -266,12 +266,12 @@ export const faqs = [
   {
     topic: "Proceso penal",
     question: "¿Qué debo hacer si recibo una notificación de Fiscalía?",
-    answer: "Debe solicitar asesoría inmediata antes de rendir versión o entregar documentación, para evitar errores estratégicos desde el inicio.",
+    answer: "Es aconsejable obtener asesoría técnica antes de rendir versión o entregar documentación. Las actuaciones de la fase preprocesal condicionan la estrategia defensiva en las etapas posteriores.",
   },
   {
     topic: "Proceso penal",
     question: "¿Qué ocurre después de una formulación de cargos?",
-    answer: "Se abre una etapa procesal en la que la defensa debe analizar la imputación, los elementos de convicción, los riesgos procesales y la estrategia probatoria.",
+    answer: "Con la formulación de cargos inicia la instrucción fiscal. En esta etapa la defensa debe examinar la imputación, los elementos de convicción, la procedencia de medidas cautelares y la estrategia probatoria.",
   },
   {
     topic: "Evaluación y cita",
@@ -291,32 +291,32 @@ export const faqs = [
   {
     topic: "Evaluación y cita",
     question: "¿Atienden urgencias penales?",
-    answer: "Sí, previa disponibilidad y evaluación de la situación por parte del Dr. Fausto Vásquez Cevallos.",
+    answer: "Sí, sujeto a disponibilidad y a la valoración previa del asunto por parte del Dr. Fausto Vásquez Cevallos.",
   },
   {
     topic: "Evaluación y cita",
     question: "¿La primera consulta tiene costo?",
-    answer: "La evaluación jurídica privada tiene un valor definido. Consulte directamente para conocer las condiciones vigentes.",
+    answer: "La evaluación jurídica privada tiene honorarios previamente establecidos. Consulte directamente las condiciones vigentes.",
   },
   {
     topic: "Evaluación y cita",
     question: "¿Puedo agendar una consulta online?",
-    answer: "Sí. La asesoría online está disponible para clientes dentro y fuera de Ecuador, a través de videollamada o llamada telefónica.",
+    answer: "Sí. La asesoría virtual está disponible para clientes dentro y fuera del Ecuador, mediante videoconferencia o llamada telefónica.",
   },
   {
     topic: "Especialidades",
-    question: "¿Manejan casos de lavado de activos?",
+    question: "¿Asumen la defensa en casos de lavado de activos?",
     answer: "Sí. La firma trabaja en defensa penal económica y casos complejos relacionados con delitos financieros, lavado de activos y delitos societarios.",
   },
   {
     topic: "Especialidades",
-    question: "¿Manejan delitos contra la administración pública?",
+    question: "¿Asumen la defensa en delitos contra la administración pública?",
     answer: "Sí. Se atienden casos relacionados con cohecho, peculado, concusión, tráfico de influencias y otras figuras penales contra la administración pública.",
   },
   {
     topic: "Proceso penal",
     question: "¿Qué diferencia tiene una defensa penal estratégica?",
-    answer: "No se limita a responder escritos. Analiza riesgos, prueba, teoría del caso, dogmática penal, tiempos procesales y escenarios de decisión para construir una arquitectura de defensa.",
+    answer: "No se limita a contestar escritos. Integra el análisis de riesgos, la prueba, la teoría del caso, la dogmática penal, los plazos procesales y los escenarios de decisión en una estrategia defensiva coherente.",
   },
   {
     topic: "Evaluación y cita",
@@ -336,7 +336,7 @@ export const faqs = [
   {
     topic: "Evaluación y cita",
     question: "¿Cómo se agenda una cita?",
-    answer: "El cliente debe contactarse por WhatsApp o formulario web, enviar información básica del caso y coordinar fecha, modalidad y condiciones de atención.",
+    answer: "La persona interesada puede comunicarse por WhatsApp o mediante el formulario web. El despacho confirma disponibilidad, descarta conflictos de interés y coordina fecha, modalidad y condiciones de atención.",
   },
   {
     topic: "Especialidades",
@@ -346,7 +346,7 @@ export const faqs = [
   {
     topic: "Especialidades",
     question: "¿Atienden casos constitucionales?",
-    answer: "Sí. Se trabaja en temas constitucionales vinculados a procesos penales, garantías jurisdiccionales y defensa de derechos fundamentales.",
+    answer: "Sí. Se atienden asuntos constitucionales vinculados al proceso penal, garantías jurisdiccionales y tutela de derechos fundamentales.",
   },
   {
     topic: "Evaluación y cita",
@@ -355,8 +355,8 @@ export const faqs = [
   },
   {
     topic: "Publicaciones",
-    question: "¿Se puede comprar libros desde la web?",
-    answer: "Consulte disponibilidad y condiciones de compra y envío a través del formulario de contacto o WhatsApp.",
+    question: "¿Es posible adquirir las publicaciones del autor?",
+    answer: "Consulte la disponibilidad de las obras y las condiciones de adquisición y envío mediante el formulario de contacto o WhatsApp.",
   },
   {
     topic: "Proceso penal",
@@ -366,12 +366,12 @@ export const faqs = [
   {
     topic: "Proceso penal",
     question: "¿La formación académica del abogado influye en la defensa?",
-    answer: "Sí. La profundidad doctrinal permite construir teoría del caso, argumentar con solidez y anticipar líneas de imputación. No es lo mismo litigar con oficio que con conocimiento.",
+    answer: "Sí. La solidez doctrinal permite construir la teoría del caso, argumentar con rigor y anticipar las líneas de imputación. La práctica forense se fortalece cuando descansa en un conocimiento profundo de la dogmática penal.",
   },
   {
     topic: "Proceso penal",
     question: "¿Cuánto puede durar un proceso penal en Ecuador?",
-    answer: "Depende de la etapa, la complejidad del caso y la carga del órgano judicial. Puede durar desde meses hasta varios años. La defensa debe estar preparada para la duración del proceso.",
+    answer: "Depende de la etapa, la complejidad del asunto, el número de sujetos procesales y la carga del órgano jurisdiccional. Puede extenderse desde meses hasta varios años, por lo que la estrategia defensiva debe concebirse para todo el proceso.",
   },
   {
     topic: "Especialidades",
@@ -386,7 +386,7 @@ export const faqs = [
   {
     topic: "Proceso penal",
     question: "¿Se puede cambiar de abogado durante el proceso?",
-    answer: "Sí. El imputado o procesado tiene derecho a designar un nuevo defensor en cualquier etapa del proceso. La firma puede asumir la defensa previa evaluación del estado procesal.",
+    answer: "Sí. La persona procesada tiene derecho a designar un nuevo defensor en cualquier etapa del proceso. La firma puede asumir la defensa previo examen del estado procesal.",
   },
 ]
 export const proofInstitutions = [

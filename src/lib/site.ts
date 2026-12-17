@@ -89,7 +89,7 @@ export const processSteps = [
   },
   {
     title: "Prueba y Argumentación",
-    text: "Seleccionamos, producimos y controvertimos la prueba clave para construir argumentos contundentes.",
+    text: "Seleccionamos, producimos y contradecimos la prueba determinante para sustentar una argumentación sólida.",
     iconName: "Gavel",
   },
   {
@@ -99,7 +99,7 @@ export const processSteps = [
   },
   {
     title: "Protección de Libertad, Patrimonio y Reputación",
-    text: "Nuestro objetivo final: resguardar lo que más valora con estrategias efectivas y confidenciales.",
+    text: "Finalidad de la defensa: resguardar los bienes jurídicos comprometidos con estrategia técnica y reserva profesional.",
     iconName: "Lock",
   },
 ];
@@ -113,9 +113,9 @@ export const courses = [
 ];
 
 export const eventFormats = [
-  "Masterclass online",
+  "Clases magistrales virtuales",
   "Seminarios presenciales",
-  "Eventos premium para abogados",
+  "Jornadas académicas para abogados",
   "Conferencias internacionales",
   "Programas de formación avanzada",
 ];
@@ -133,7 +133,7 @@ export const featuredPosts = [
     title: "Responsabilidad Penal de la Persona Jurídica",
     category: "Derecho Penal Económico",
     summary:
-      "La evolución dogmática y práctica de la responsabilidad penal de las corporaciones en el COIP ecuatoriano.",
+      "Evolución dogmática y aplicación práctica de la responsabilidad penal de la persona jurídica en el Código Orgánico Integral Penal.",
     icon: Building2,
     href: "/areas-de-practica/lavado-de-activos",
   },
@@ -141,7 +141,7 @@ export const featuredPosts = [
     title: "El Principio de Confianza y los Delitos de Omisión",
     category: "Litigio Estratégico",
     summary:
-      "Límites técnicos de la imputación objetiva en las decisiones directivas y empresariales complejas.",
+      "Alcance del principio de confianza y límites de la imputación objetiva en decisiones directivas y estructuras empresariales con división del trabajo.",
     icon: Scale,
     href: "/areas-de-practica/delitos-administracion-publica",
   },
@@ -149,7 +149,7 @@ export const featuredPosts = [
     title: "La Falsedad Documental en Materia Penal",
     category: "Dogmática Penal",
     summary:
-      "Estudio dogmático sobre la alteración de la verdad, la prueba instrumental y el dolo procesal en Ecuador.",
+      "Estudio dogmático sobre la alteración de la verdad documental, la prueba instrumental y el elemento subjetivo del tipo en el ordenamiento ecuatoriano.",
     icon: FileText,
     href: "/areas-de-practica/litigio-penal-estrategico",
   },
@@ -157,7 +157,7 @@ export const featuredPosts = [
     title: "Litigio Penal Estratégico y Teoría del Caso",
     category: "Técnica Procesal",
     summary:
-      "Diseño científico de la teoría del caso frente a la imputación fiscal en el proceso penal ecuatoriano.",
+      "Construcción metodológica de la teoría del caso frente a la imputación fiscal en el proceso penal ecuatoriano.",
     icon: Target,
     href: "/areas-de-practica/constitucional-penal",
   },
@@ -210,7 +210,7 @@ export const representativeMatters = [
 export const pageDescriptions = {
   home: "Defensa penal estratégica para casos complejos en derecho penal económico, constitucional, político y financiero.",
   firma:
-    "Firma jurídica premium enfocada en defensa penal compleja, litigio estratégico y casos de alto impacto.",
+    "Estudio jurídico dedicado a la defensa penal en asuntos complejos, el litigio estratégico y los casos de alto impacto.",
   areas:
     "Áreas de defensa penal especializada: derecho penal económico, delitos financieros, administración pública, constitucional penal y litigio estratégico.",
   penal:
@@ -218,7 +218,7 @@ export const pageDescriptions = {
   academia:
     "Academia de Derecho Penal y Litigio Estratégico para formación avanzada de abogados, estudiantes y profesionales.",
   eventos:
-    "Eventos, seminarios y masterclass de alto nivel en derecho penal económico y litigio estratégico.",
+    "Conferencias, seminarios y clases magistrales en derecho penal económico y litigio estratégico.",
   blog: "Análisis penal estratégico sobre derecho penal económico, delitos financieros, lavado de activos y litigio penal.",
   contacto:
     "Solicite una evaluación estratégica para investigaciones penales, audiencias próximas o conflictos con riesgo penal.",
@@ -231,4 +231,4 @@ export function whatsappHref(message: string) {
 }
 
 export const contactMessage =
-  "Hola, deseo solicitar una evaluación estratégica de mi caso con Dr. Fausto Vásquez Cevallos — Estudio Jurídico.";
+  "Estimado Dr. Fausto Vásquez Cevallos: deseo solicitar una evaluación estratégica de mi caso.";

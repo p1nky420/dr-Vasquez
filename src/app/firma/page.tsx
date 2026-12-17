@@ -29,7 +29,7 @@ export default function FirmaPage() {
         <div className="ed-profile__statement">
           <p className="ed-kicker">Trayectoria · Ejercicio desde 2000</p>
           <h2 id="firma-trayectoria">Defensa penal, docencia y escritura.</h2>
-          <p>Su práctica se concentra en asuntos de administración pública y derecho penal económico. El estudio de la prueba y de cómo se atribuye responsabilidad conecta su trabajo en el despacho con su obra jurídica.</p>
+          <p>Su práctica se concentra en asuntos de administración pública y derecho penal económico. El estudio de la prueba y de los criterios de atribución de responsabilidad penal vincula su ejercicio profesional con su obra jurídica.</p>
           <Link href="/academia#trayectoria-academica" className="ed-text-link">Actividad académica <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </div>
       </section>
@@ -45,7 +45,7 @@ export default function FirmaPage() {
         </div>
       </section>
       <aside className="in-wrap in-tint in-action" aria-labelledby="perfil-contacto">
-        <div><h2 id="perfil-contacto">Una primera conversación</h2><p>El despacho revisa disponibilidad y posibles conflictos de interés antes de recibir documentación sensible.</p></div>
+        <div><h2 id="perfil-contacto">Primera consulta</h2><p>El despacho revisa disponibilidad y posibles conflictos de interés antes de recibir documentación sensible.</p></div>
         <Link href="/contacto#contenido" className="fv-cover__action">Solicitar evaluación privada <ArrowUpRight size={17} aria-hidden="true" /></Link>
       </aside>
     </div>
