@@ -53,7 +53,7 @@ export function Footer() {
         </nav>
       </div>
       <div className="border-t border-[#76572f]/15 px-5 py-4 text-center text-[0.6rem] uppercase tracking-[0.2em] text-[#64584d] sm:text-[0.65rem]">
-        Diseñado y desarrollado por <a href="https://mateoguerrero.lat" target="_blank" rel="noreferrer" className="inline-flex min-h-6 items-center py-0.5 text-[#76572f] hover:text-[#24211e] transition-colors">MG Web Studio</a>
+        Diseñado y desarrollado por <a href="https://www.instagram.com/mgwstudio.ec/" target="_blank" rel="noreferrer" className="inline-flex min-h-6 items-center py-0.5 text-[#76572f] hover:text-[#24211e] transition-colors">MG Web Studio</a>
       </div>
     </footer>
   );
